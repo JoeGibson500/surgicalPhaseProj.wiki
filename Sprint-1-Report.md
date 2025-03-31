@@ -133,7 +133,7 @@ During Sprint 1, some key observations and challenges arose that will influence 
   - Solutions such as balanced sampling or data augmentation for underrepresented phases may be required.  
 
 - **Feature Extraction Methods Need Comparison**  
-  - While CNN-based spatial feature extraction is planned, additional methods such as **temporal embeddings (optical flow, frame deltas)** will be tested.  
+  - While CNN-based spatial feature extraction is planned, additional methods such as temporal embeddings (optical flow, frame deltas)** will be tested.  
   - Comparisons will be made to determine which features provide the best accuracy for surgical phase recognition.  
 
 ---
